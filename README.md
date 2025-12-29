@@ -1,15 +1,29 @@
-# Game of Chance
+# Game of Chance 🃏
 
-Welcome to the **Game of Chance** Repository! 
+A terminal-based suite for classic card games, written in Python.
 
-This is an unfinished project of mine that aims to create a simple terminal game in which players can play two popular card games:
-- **Durak**, which is popular in Eastern Europe, and
-- **Uno**, which is known worldwide.
+## 📌 Project Status: Work in Progress
 
-Actually I programmed the game a while ago for a programming contest in Ukraine, finished it, but then lost the files. I have not gotten around to finishing it since then.
+This project is currently a **reconstruction**. I originally built a full version of this for a programming contest in Ukraine, but the source files were lost. I am now rebuilding it from scratch with a focus on better architecture.
 
-The game is intended to support multiplayer. The project is written in Python and utilizes basic terminal input and output for interaction. The files currently uploaded to the repository are my first attempt at starting from scratch. When I have more time, I plan to start over (because what I have done so far looks extremely messy and poorly designed) and build it up gradually.
+> [!NOTE]
+> The current files are an initial "sketch." I plan to refactor the entire structure soon to move away (or refactor...) from the current messy and buggy design.
 
-BTW, this is exactly where one another project of mine, **[pyansistring](https://github.com/l1asis/pyansistring)**, was born as well. I separated it from this project because I needed it for terminal text formatting. In comparison to this project, pyansistring is at least usable.
+## 🎮 Planned Games
+* **Durak:** The classic Eastern European card game.
+* **Uno:** The world-famous color and number-matching card game.
 
-Feel free to explore the repository, and if you have any suggestions or would like to collaborate, please reach out!
+## 🛠 Features & Origins
+* **Multiplayer Support:** Designed for terminal-based competitive play.
+* **Rich Text:** This project actually birthed **[pyansistring](https://github.com/l1asis/pyansistring)**, a library I initially created to handle the ANSI formatting for this game's interface. It has since evolved into a standalone project.
+
+## 🚀 How to Help
+Since the project is in its renaissance phase, I am very open to suggestions regarding:
+* Game logic architecture.
+* Terminal UI improvements.
+* Multiplayer networking ideas.
+
+Feel free to open an issue or reach out if you'd like to collaborate!
+
+## 📄 License
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
