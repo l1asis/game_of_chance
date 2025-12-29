@@ -1,0 +1,14 @@
+- [X] `Terminal` should be as a regular `Object` and should be the beginning of everything ? (or just be an object lol)
+- [X] Should my default objects all have `TAB` binded as `change_object_focus` ?
+- [X] Objects should be in a dictionary to avoid complexity of different variables with `*_objects` name ?
+- [X] Add a method to disconnect things (delete them) ?
+
+- [ ] Should my default `Object`s have `F1` binded as `show_help_message` ?
+- [ ] Test keypresses on UNIX (Linux) ? QUE: .../devices
+- [X] Add delay for keypresses in order to avoid too fast switching by high framerate ?
+- [ ] Add `Warning`, or `Alert` class that will inherit from `Menu` ? (it should block the parent object.)
+- [X] Add `is_to_remove` flag in the `Object` class and check in the loop for it, in order to disconnect things like `Form`s ?
+- [X] Fix the `Slider` so that it can begin from whatever `x` position the user want
+- [ ] Improve binding keys (https://stackoverflow.com/questions/972/adding-a-method-to-an-existing-object-instance-in-python)
+- [ ] Fix the bug of non-rendered child objects, remove `applied` object type and change these to be `updated`
+- [ ] ...

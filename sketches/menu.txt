@@ -1,0 +1,27 @@
+╭───────────────────────────────────────────────────╮
+│                     MAIN MENU                     │
+│───────────────────────────────────────────────────│
+│ Welcome back, <username> !                        │
+│                                                   │
+│               1. Play 'Durak Online'              │
+│               2. Play 'UNO Online'                │
+│               3. Play 'Solitaire'                 │
+│               4. Play 'Minesweeper'               │
+│               5. Change username                  │
+│               6. Exit                             │
+│                                                   │
+╰───────────────────────────────────────────────────╯
+
+╭───────────────────────────╮
+│         MAIN MENU         │
+│───────────────────────────│
+│ Welcome back, <username>! │
+│                           │
+│ 1. Play 'Durak Online'    │
+│ 2. Play 'UNO Online'      │
+│ 3. Play 'Solitaire'       │
+│ 4. Play 'Minesweeper'     │
+│ 5. Change username        │
+│ 6. Exit                   │
+│                           │
+╰───────────────────────────╯

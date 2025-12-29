@@ -1,0 +1,17 @@
+
+        PLAYERS:                  THROWER:      DEFENDER: 
+   someone     4 cards            someone      anotherone
+   anotherone  3 cards <-- YOU
+   anybody     6 cards            TRUMP: ♣10    DECK: 18 cards
+
+    ┌───┬───────┐   ┌───┬───────┐   +---+-------+   +---+-------+
+    │10 │A     ♥│   │10 │J     ♠│   |J  |Q     ♣|   |J  |K     ♣|
+    │   │       │   │   │       │   |   |       |   |   |       |
+    │   │   ♥   │   │   │   ♠   │   |   |   ♣   |   |   |   ♣   |
+    │   │       │   │   │       │   |   |       |   |   |       |
+    │♥  │♥     A│   │♠  │♠     J│   |♦  |♣     Q|   |♣  |♣     K|
+    └───┴───────┘   └───┴───────┘   +---+-------+   +---+-------+
+
+                        YOUR CARDS ('ENTER' TO MOVE):
+           Diamonds ♦A   Clubs ♣A   Spades ♠A
+                                                TAKE CARDS
